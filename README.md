@@ -1,6 +1,6 @@
 # mobileappdesign for Claude Code
 
-Official Claude Code plugin for [mobileappdesign](https://www.mobileappdesign.io). Your agent searches 250,000+ real iOS app screens and looks at the actual screenshots while it builds.
+Official Claude Code plugin for [mobileappdesign](https://www.mobileappdesign.io). Your agent searches 170,000+ real iOS app screens and looks at the actual screenshots while it builds.
 
 ## Install
 

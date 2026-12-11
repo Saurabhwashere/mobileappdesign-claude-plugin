@@ -5,7 +5,7 @@ description: Look at how real iOS apps design a screen or flow before building i
 
 # Mobile design reference
 
-The `mobileappdesign` MCP server gives you 250,000+ real iOS app screens. Look at real examples before you design or build a mobile screen.
+The `mobileappdesign` MCP server gives you 170,000+ real iOS app screens. Look at real examples before you design or build a mobile screen.
 
 ## Tools
 
