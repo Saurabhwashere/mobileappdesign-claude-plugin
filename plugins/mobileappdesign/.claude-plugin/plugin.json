@@ -1,0 +1,22 @@
+{
+  "name": "mobileappdesign",
+  "version": "0.1.0",
+  "description": "Search 250,000+ real iOS app screens and flows while you design and build mobile UI.",
+  "author": {
+    "name": "mobileappdesign",
+    "url": "https://www.mobileappdesign.io"
+  },
+  "homepage": "https://www.mobileappdesign.io/mcp",
+  "keywords": [
+    "mobile",
+    "ios",
+    "ui",
+    "design",
+    "screenshots",
+    "ux",
+    "patterns"
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://www.mobileappdesign.io/privacy"
+}

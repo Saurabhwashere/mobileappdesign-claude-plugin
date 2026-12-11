@@ -1,0 +1,19 @@
+{
+  "name": "mobileappdesign",
+  "owner": {
+    "name": "mobileappdesign",
+    "url": "https://www.mobileappdesign.io"
+  },
+  "metadata": {
+    "description": "Official mobileappdesign plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "mobileappdesign",
+      "source": "./plugins/mobileappdesign",
+      "description": "Search 250,000+ real iOS app screens and flows while you design and build mobile UI.",
+      "category": "design",
+      "homepage": "https://www.mobileappdesign.io/mcp"
+    }
+  ]
+}

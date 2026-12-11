@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mobileappdesign": {
+      "type": "http",
+      "url": "https://www.mobileappdesign.io/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${MOBILEAPPDESIGN_API_KEY}"
+      }
+    }
+  }
+}
